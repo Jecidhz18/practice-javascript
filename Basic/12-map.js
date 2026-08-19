@@ -37,12 +37,17 @@ console.log(myMap.has("age"))
 myMap.delete("email")
 console.log(myMap)
 
-// keys y values
+// keys, values y entries
 console.log(myMap.keys())
 console.log(myMap.values())
+
+console.log(myMap.entries())
+
+// size
+
+console.log(myMap.size)
 
 // clear
 
 myMap.clear()
 console.log(myMap)
-
