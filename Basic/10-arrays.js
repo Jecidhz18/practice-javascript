@@ -8,6 +8,20 @@ let myArray2 = new Array()
 console.log(myArray)
 console.log(myArray2)
 
+// Inicialización
+
+myArray = [3]
+myArray2 = new Array(3)
+
+console.log(myArray)
+console.log(myArray2)
+
+myArray = [1, 2, 3, 4]
+myArray2 = new Array(1, 2, 3, 4)
+
+console.log(myArray)
+console.log(myArray2)
+
 myArray = ["Jecid", "Juan", "Miguel", "Paco", 37, false]
 myArray2 = new Array("Jecid", "Juan", "Miguel", "Paco", 27, true)
 
